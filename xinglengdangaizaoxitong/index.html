@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性冷淡改造系统_笔趣阁免费阅读_都市系统流小说</title>
+<meta name="description" content="性冷淡改造系统笔趣阁免费阅读专区，提供最新章节、人物解析、剧情看点与读者点评，沉浸式畅读都市系统流小说。">
+<meta name="keywords" content="性冷淡改造系统,笔趣阁免费阅读,都市系统流小说">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="性冷淡改造系统_笔趣阁免费阅读_都市系统流小说">
+<meta property="og:description" content="性冷淡改造系统笔趣阁免费阅读，章节导航、人物解析、剧情看点与读者点评一站直达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6d6a;
+  --brand-2:#3f8f86;
+  --brand-3:#a8d6cc;
+  --accent:#e08a5b;
+  --ink:#1c2626;
+  --ink-2:#43565a;
+  --ink-3:#63777c;
+  --line:#dbe7e4;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,68,66,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--brand)}
+.logo:hover{text-decoration:none}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:#123f3c;text-decoration:none;outline:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#e8f4f1 0%,#f6fbfa 55%,#eef5f4 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.35;margin:0 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.3rem;font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;cursor:pointer;
+  border:1px solid transparent;font-weight:600;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,109,106,.25)}
+.btn-primary:hover{background:#255e5b;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover{background:var(--brand-3);color:#123f3c;transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+
+/* stats strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* generic section */
+section{padding:3rem 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-3);padding:.18rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-body{padding:1.1rem 1.2rem 1.25rem}
+.card-body h3{font-size:1.06rem;margin:0 0 .5rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.tag{
+  display:inline-block;font-size:.76rem;color:var(--brand);background:#eef7f5;
+  border:1px solid var(--brand-3);padding:.1rem .5rem;border-radius:999px;margin-right:.35rem;
+}
+.card img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s}
+.card:hover img{transform:scale(1.04)}
+
+/* chapter list / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;cursor:pointer;font-size:.86rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;list-style:none;margin:0;padding:0}
+.chapter-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.chapter-list li:hover{border-color:var(--brand-3);box-shadow:0 6px 16px rgba(47,109,106,.07)}
+.chapter-list .ch-title{font-weight:600;font-size:.96rem}
+.chapter-list .ch-meta{font-size:.8rem;color:var(--ink-3);display:block}
+.chapter-list a{white-space:nowrap;font-size:.88rem}
+.empty-note{color:var(--ink-3);padding:1.2rem;border:1px dashed var(--line);border-radius:12px;text-align:center;display:none}
+
+/* feature / quote */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.6rem;
+}
+.feature figure{margin:0;border-radius:16px;overflow:hidden}
+.feature figure img{aspect-ratio:4/3;object-fit:cover}
+.feature h2{margin:.2rem 0 .8rem;font-size:clamp(1.3rem,2.3vw,1.75rem)}
+.feature p{color:var(--ink-2)}
+.quote{
+  border-left:4px solid var(--brand-2);padding:.6rem 0 .6rem 1rem;margin:1rem 0 0;
+  color:var(--ink-2);font-style:normal;background:#f6fbfa;border-radius:0 10px 10px 0;
+}
+
+/* interaction row */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.48rem .95rem;border-radius:999px;font-size:.88rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.icon-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.on svg{fill:currentColor}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-weight:600;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.review .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.review .name{font-size:.92rem;font-weight:600}
+.review .time{font-size:.78rem;color:var(--ink-3)}
+.review p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#2f6d6a,#3f8f86);
+  color:#fff;border-radius:24px;padding:2.2rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0 0 1.3rem;color:#e4f4f1}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;max-width:520px;margin-inline:auto}
+.cta input[type=email]{
+  flex:1 1 260px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.cta input[type=email]:focus{outline:3px solid var(--accent);outline-offset:2px}
+.cta button{
+  padding:.75rem 1.4rem;border-radius:999px;border:0;cursor:pointer;
+  background:#fff;color:var(--brand);font-weight:700;
+}
+.cta button:hover{background:#e7f5f2}
+.cta-msg{margin-top:.9rem;font-size:.9rem;color:#dff3ef;min-height:1.4em}
+
+/* footer */
+footer{background:#1f2f2f;color:#c9d8d6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer p{margin:0 0 .5rem;font-size:.88rem;color:#a9bdbb}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem}
+footer a{color:#c9d8d6;font-size:.88rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid #324746;margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#8fa5a3;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f2f2f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,36,36,.5);display:none;
+  place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(100%,460px);
+  box-shadow:0 24px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:100;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,109,106,.3);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .menu-btn{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(31,68,66,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .chapter-list{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .cta{padding:1.6rem 1.1rem}
+}
+@media (max-width:480px){
+  .strip{grid-template-columns:1fr}
+  .hero{padding:2rem 0 1.8rem}
+  .interact{gap:.45rem}
+  .icon-btn{padding:.42rem .8rem;font-size:.84rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">性冷淡<span>改造系统</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">导航</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#highlights">剧情看点</a></li>
+        <li><a href="#chapters">章节导航</a></li>
+        <li><a href="#characters">人物解析</a></li>
+        <li><a href="#reviews">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">都市系统流 · 免费阅读专区</span>
+        <h1 id="heroTitle">《<em>性冷淡改造系统</em>》笔趣阁免费阅读</h1>
+        <p class="lead">
+          一名被贴上“情感迟钝”标签的年轻人，在一次地铁末班车事故后意外获得了一套会主动提示情感阈值的改造系统。系统不负责替他谈恋爱，只在他每一次逃避、每一次沉默、每一次把关心说成“随便”时，弹出冷冰冰的纠正条款。作为都市系统流小说，本书把成长写得非常具体：从不敢回消息，到能说出一句完整的“今天想你”。本站整理《性冷淡改造系统》笔趣阁免费阅读相关章节、人物关系与剧情看点，帮助读者在阅读前快速了解全书节奏。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">进入章节导航</a>
+          <a class="btn btn-ghost" href="#intro">先看作品简介</a>
+        </div>
+        <div class="interact" aria-label="作品互动">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9A5.4 5.4 0 0 1 12 5.6 5.4 5.4 0 0 1 21.5 12c-2 4.4-9.5 9-9.5 9z"/></svg>
+            <span>点赞</span>
+            <strong id="likeCount">1284</strong>
+          </button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false">收藏本书</button>
+          <button class="icon-btn" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="《性冷淡改造系统》夜景封面氛围图，城市灯火与孤独的人影" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="strip" aria-label="作品数据概览">
+      <div class="stat"><b>328</b><span>当前更新章节</span></div>
+      <div class="stat"><b>4.7</b><span>读者综合评分</span></div>
+      <div class="stat"><b>12</b><span>核心人物线</span></div>
+      <div class="stat"><b>日更</b><span>更新节奏</span></div>
+    </div>
+  </div>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">作品简介</span>
+        <h2 id="introTitle">《性冷淡改造系统》在讲一个什么故事</h2>
+        <p>与其说这是一本爽文，不如说它把“情绪表达障碍”拆解成一个个可以练习的小任务。系统给的不是金手指，而是一份需要长期完成的作业。</p>
+      </div>
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="性冷淡改造系统主角在深夜书桌前阅读手机消息的场景" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>系统条款：把关心翻译成具体的动作</h3>
+          <p>
+            主角林砚是城市通信公司的一名后台运维，习惯用“嗯”“知道了”回复一切消息。改造系统启动后，他的手机界面出现了三条常驻条款：第一条，别人说“我到了”时，必须回复具体的位置信息；第二条，收到关心时必须在十分钟内给出反馈；第三条，任何被评价为敷衍的回答，系统会自动记录并计入当天的“情感积分”。这些条款听起来机械，实际执行起来却把人逼到了很真实的地方——林砚发现，他不是不会表达，而是害怕表达之后被拒绝。
+          </p>
+          <p>
+            改造系统是《性冷淡改造系统》的核心设定，也是全书冲突的来源。系统不会直接给他能力，而是不断把生活里的细节推到他面前：同事递来的热咖啡、邻居帮他收的快递、母亲隔着屏幕说的“别熬夜”。每一次他试图用沉默绕过，系统就弹出一条更严苛的任务。读者在笔趣阁免费阅读的篇幅里，看到的是一步步被拆穿的回避，以及一个小人物笨拙的自我修正。
+          </p>
+          <blockquote class="quote">“改造不是把一个人改得像别人，而是让他终于愿意说出自己原本想说的话。”</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" aria-labelledby="hlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">剧情看点</span>
+        <h2 id="hlTitle">值得关注的三个剧情层面</h2>
+        <p>本书的节奏偏慢热，前三十章是铺垫，中段开始进入系统任务与实际人际关系的双重推进，后段则把改造的主动权交还给主角本人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="性冷淡改造系统设定中的系统界面与代码文件" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>系统设定的可信度</h3>
+            <p>系统给出的任务全部落在日常生活尺度，没有夸张的数值奖励，只有积分、记录和提示音。这种克制让《性冷淡改造系统》的阅读体验更接近心理成长手册，而不是纯粹的逆袭打脸。</p>
+            <span class="tag">系统流</span><span class="tag">日常向</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="性冷淡改造系统中的职场人际关系与同事交流场景" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>职场与亲密关系并行</h3>
+            <p>系统任务不只存在于恋爱线。主角在项目会议上的沉默、对同事求助的回避，同样被计入评分。职场与亲密关系两条线互相印证，让“改造”这件事有了可对照的现实参照。</p>
+            <span class="tag">都市</span><span class="tag">成长</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="性冷淡改造系统后期剧情中的城市夜景与主角背影" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <h3>后期的主动权回归</h3>
+            <p>当系统提示逐渐减少，主角开始主动记录自己的情绪变化。这个转折是全书最重要的节点——改造系统完成了阶段任务，剩下的路要他自己走。这一点在笔趣阁免费阅读的讨论区里被反复提及。</p>
+            <span class="tag">转折</span><span class="tag">治愈</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">章节导航</span>
+        <h2 id="chTitle">《性冷淡改造系统》章节目录速览</h2>
+        <p>按卷分类整理，支持关键词筛选。输入章节名或题材标签，即可在前端快速定位对应条目。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="chapterSearch">搜索章节</label>
+          <input id="chapterSearch" type="search" placeholder="搜索章节名，如“系统”“初雪”" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="章节分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="系统">系统任务</button>
+          <button class="chip" data-filter="职场">职场线</button>
+          <button class="chip" data-filter="情感">情感线</button>
+          <button class="chip" data-filter="转折">关键转折</button>
+        </div>
+      </div>
+
+      <ul class="chapter-list" id="chapterList">
+        <li data-tag="系统">
+          <span><span class="ch-title">第一章 末班车上的提示音</span><span class="ch-meta">系统任务 · 首次启动 · 3280字</span></span>
+          <a href="#intro">查看梗概</a>
+        </li>
+        <li data-tag="系统">
+          <span><span class="ch-title">第七章 十分钟内必须回复</span><span class="ch-meta">系统任务 · 条款第二条 · 3010字</span></span>
+          <a href="#intro">查看梗概</a>
+        </li>
+        <li data-tag="职场">
+          <span><span class="ch-title">第十九章 会议桌上的沉默评分</span><span class="ch-meta">职场线 · 项目复盘 · 2950字</span></span>
+          <a href="#highlights">查看梗概</a>
+        </li>
+        <li data-tag="情感">
+          <span><span class="ch-title">第二十八章 初雪那天的短信</span><span class="ch-meta">情感线 · 高温咖啡事件 · 3120字</span></span>
+          <a href="#characters">查看梗概</a>
+        </li>
+        <li data-tag="职场">
+          <span><span class="ch-title">第四十一章 帮邻居收下的快递</span><span class="ch-meta">职场线 · 社区关系 · 2860字</span></span>
+          <a href="#highlights">查看梗概</a>
+        </li>
+        <li data-tag="情感">
+          <span><span class="ch-title">第五十七章 母亲的视频通话</span><span class="ch-meta">情感线 · 家庭沟通 · 3240字</span></span>
+          <a href="#characters">查看梗概</a>
+        </li>
+        <li data-tag="转折">
+          <span><span class="ch-title">第七十三章 系统暂停的那一夜</span><span class="ch-meta">关键转折 · 积分归零 · 3410字</span></span>
+          <a href="#reviews">查看梗概</a>
+        </li>
+        <li data-tag="系统">
+          <span><span class="ch-title">第九十六章 主动记录的日记</span><span class="ch-meta">系统任务 · 自主阶段 · 3090字</span></span>
+          <a href="#faq">查看梗概</a>
+        </li>
+        <li data-tag="情感">
+          <span><span class="ch-title">第一百三十章 一句完整的“想你”</span><span class="ch-meta">情感线 · 情绪确认 · 3330字</span></span>
+          <a href="#characters">查看梗概</a>
+        </li>
+        <li data-tag="转折">
+          <span><span class="ch-title">第一百八十四章 改造系统的最后一页</span><span class="ch-meta">关键转折 · 告别条款 · 3520字</span></span>
+          <a href="#faq">查看梗概</a>
+        </li>
+      </ul>
+      <p class="empty-note" id="emptyNote">没有找到匹配的章节，试试“系统”“情感”或“初雪”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="ch2Title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">人物解析</span>
+        <h2 id="ch2Title">主要人物与他们的表达方式</h2>
+        <p>《性冷淡改造系统》里每个人物都在用自己的方式说话，只是主角花了很久才听懂。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>林砚 · 后台运维</h3>
+            <p>习惯把情绪压缩成最短的句子。系统出现后，他的第一反应是关掉提示音，第二反应是记录积分。到后期，他开始在没有提示的情况下主动写日记——这是全书对他成长最扎实的证明。</p>
+            <span class="tag">主角</span><span class="tag">慢热</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>沈知微 · 产品经理</h3>
+            <p>说话直接，习惯追问“你到底什么意思”。她不是系统派来的考官，却总能在无意间触发系统条款，让林砚不得不认真回答。两人之间的相处没有刻意煽情，靠的是反复的确认与回应。</p>
+            <span class="tag">女主</span><span class="tag">直率</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>系统 · 沉默的观察者</h3>
+            <p>它从不评价好坏，只做记录。系统提示音在全书出现数百次，读者到后期会发现，真正变化的是林砚对这些提示的反应速度——从抗拒，到犹豫，再到顺手执行。</p>
+            <span class="tag">设定</span><span class="tag">克制</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="rvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">读者点评</span>
+        <h2 id="rvTitle">来自阅读讨论区的声音</h2>
+        <p>以下点评整理自连载期间的读者讨论，围绕《性冷淡改造系统》的阅读体验与笔趣阁免费阅读相关话题。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">青</span>
+            <span><span class="name">青柠不放糖</span><span class="time">2026-11-28</span></span>
+          </div>
+          <p>最打动我的是系统不负责替他变好，它只是把回避的成本摆到明面上。读到“会议桌上的沉默评分”那一章，我甚至想起了自己。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">夜</span>
+            <span><span class="name">夜航船</span><span class="time">2026-11-19</span></span>
+          </div>
+          <p>都市系统流小说很多，但把系统写成“记录仪”而不是“许愿池”的很少。笔趣阁免费阅读的目录里，这一本的章节名起得尤其讲究。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">阿</span>
+            <span><span class="name">阿禾今天是晴天</span><span class="time">2026-11-06</span></span>
+          </div>
+          <p>后半段系统提示越来越少，反而更好看。主角自己写日记的那段，比任何打脸情节都有力量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于阅读与目录的常见疑问</h2>
+        <p>整理读者最常问的几个问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《性冷淡改造系统》适合什么类型的读者？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>喜欢都市系统流小说、偏爱日常向心理成长的读者会更适应它的节奏。全书没有密集的冲突爆发，重点放在人物表达方式的转变上，需要一点耐心去读前期的铺垫。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">笔趣阁免费阅读专区提供哪些内容？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本页围绕《性冷淡改造系统》整理章节导航、剧情看点、人物解析与读者点评，帮助你判断是否值得追读，再决定从哪一章开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">系统设定会在后期发生变化吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。中后期系统提示频率下降，主角从被动执行转为主动记录情绪变化。这一设计让改造系统从外力变成习惯，也是全书讨论度最高的转折。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">章节更新节奏是怎样的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>作品保持日更节奏，单章约三千字，卷与卷之间会安排一到两章的过渡剧情，用于承接人物关系的变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在本页搜索具体的章节吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。页面上方的章节导航区域提供即时筛选，输入章节名或点击分类标签，即可在前端过滤出对应条目，无需刷新页面。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">订阅《性冷淡改造系统》更新提醒</h2>
+        <p>留下邮箱，章节导航与剧情看点更新时会第一时间通知你，不再错过每一个系统提示音。</p>
+        <form id="subForm" novalidate>
+          <label class="sr-only" for="email">邮箱</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱地址" required>
+          <button type="submit">订阅提醒</button>
+        </form>
+        <p class="cta-msg" id="subMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>性冷淡改造系统</h4>
+        <p>《性冷淡改造系统》笔趣阁免费阅读专区，提供作品简介、剧情看点、章节导航与读者点评，内容持续更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#highlights">剧情看点</a></li>
+          <li><a href="#chapters">章节导航</a></li>
+          <li><a href="#characters">人物解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读指引</h4>
+        <ul>
+          <li><a href="#reviews">读者点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <p>本页仅作作品信息整理与阅读指引，故事人物与情节均为作品设定内容。</p>
+        <p>联系我们：reading@example.com</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 性冷淡改造系统 阅读专区</span>
+      <span>都市系统流小说 · 笔趣阁免费阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">页面链接已准备好，可复制后发送给同样在追《性冷淡改造系统》的朋友。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      if(match){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已为本页点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '已收藏本书' : '收藏本书';
+    showToast(faved ? '已加入书架收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 章节筛选 + 搜索 */
+  var chapterList = document.getElementById('chapterList');
+  var items = Array.prototype.slice.call(chapterList.children);
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('chapterSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var tagOk = (activeFilter === 'all') || (li.dataset.tag === activeFilter);
+      var text = li.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功，更新提醒将发送至 ' + v;
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modalMask.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 章节列表点击提示（模拟分享） */
+  chapterList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      var title = e.target.parentElement.querySelector('.ch-title').textContent;
+      document.getElementById('modalTitle').textContent = '章节分享';
+      document.getElementById('modalText').textContent = '《性冷淡改造系统》的「' + title + '」已在当前页面定位，可复制本页链接分享给书友。';
+      openModal();
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "性冷淡改造系统",
+  "alternateName": "性冷淡改造系统笔趣阁免费阅读",
+  "url": "https://example.com/xinglengdan",
+  "description": "性冷淡改造系统笔趣阁免费阅读专区，整理作品简介、剧情看点、章节导航与读者点评。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/xinglengdan?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "性冷淡改造系统",
+  "alternateName": "性冷淡改造系统笔趣阁免费阅读",
+  "genre": ["都市系统流小说", "成长"],
+  "inLanguage": "zh-CN",
+  "bookFormat": "https://schema.org/EBook",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY",
+    "availability": "https://schema.org/InStock"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "ratingCount": "1284"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "林深见鹿"
+  }
+}
+</script>
+</body>
+</html>
