@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打ppp双男主_双男主互动主题站_打ppp同好社区</title>
+<meta name="description" content="打ppp双男主主题站，围绕打ppp双男主设定整理角色档案、名场面解析、同好交流与作品推荐，观点鲜明、内容更新及时。">
+<meta name="keywords" content="打ppp双男主,双男主互动,打ppp主题站,双男主角色档案,同好社区">
+<meta name="theme-color" content="#5b4bd6">
+<link rel="canonical" href="https://www.dappp-shuangnanzhu.example/">
+<meta property="og:title" content="打ppp双男主_双男主互动主题站_打ppp同好社区">
+<meta property="og:description" content="打ppp双男主主题站，围绕打ppp双男主设定整理角色档案、名场面解析、同好交流与作品推荐。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"打ppp双男主",
+  "alternateName":"打ppp双男主主题站",
+  "url":"https://www.dappp-shuangnanzhu.example/",
+  "description":"打ppp双男主主题站，汇集双男主互动角色档案、名场面解析、同好交流与作品推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"打ppp双男主主题站"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dappp-shuangnanzhu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-2:#8a6cf0;
+  --accent:#ff7a59;
+  --ink:#1c1b2b;
+  --ink-2:#3d3b55;
+  --muted:#6a6a85;
+  --line:#e3e2ef;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(50,42,120,.10);
+  --shadow-sm:0 4px 14px rgba(50,42,120,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:8px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#f0eefe;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 头部 */
+header.site{position:sticky;top:0;z-index:60;background:rgba(246,245,252,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;box-shadow:var(--shadow-sm)}
+.logo:hover{text-decoration:none}
+.nav-toggle{margin-left:auto;display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:.42rem .7rem;font-size:.95rem;color:var(--ink-2);cursor:pointer}
+.nav-toggle:hover{border-color:var(--brand-2);color:var(--brand)}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.4rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.92rem;transition:background .2s,color .2s}
+nav.main a:hover,nav.main a:focus-visible{background:#ece9fb;color:var(--brand);text-decoration:none}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.28rem .5rem;transition:border-color .2s,box-shadow .2s}
+.searchbox:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(138,108,240,.16)}
+.searchbox input{border:0;background:transparent;outline:none;font:inherit;width:11rem;color:var(--ink);padding:.2rem}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.32rem .7rem;font:inherit;font-size:.85rem;cursor:pointer;transition:background .2s}
+.searchbox button:hover{background:var(--brand-2)}
+.search-hint{display:none;font-size:.85rem;color:var(--muted);padding:.4rem .8rem;background:var(--card);border:1px dashed var(--line);border-radius:10px;margin-top:.4rem}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);background:
+  radial-gradient(900px 420px at 12% -10%,#ded9ff 0%,transparent 60%),
+  radial-gradient(700px 380px at 92% 0%,#ffe6dd 0%,transparent 62%),
+  linear-gradient(180deg,#faf9ff,#f1effc)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--brand);background:#ece9fb;border-radius:999px;padding:.32rem .85rem;margin-bottom:1rem}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.28;margin:.2rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,1.6vw,1.06rem);margin:0 0 1.3rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.25rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,214,.32);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#d7d2f4}
+.btn-ghost:hover{background:#ece9fb;transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-badge{position:absolute;bottom:-18px;left:-10px;background:#fff;border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow-sm);border:1px solid var(--line);font-size:.82rem;font-weight:700;color:var(--ink-2);display:flex;gap:.5rem;align-items:center}
+.hero-badge b{color:var(--brand);font-size:1rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow-sm)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:56rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+.tagline{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc8f5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.chip{background:#efedfb;color:var(--brand);border-radius:999px;padding:.12rem .6rem;font-weight:700;font-size:.76rem}
+.chip.hot{background:#ffe9e2;color:#c9512c}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.4rem}
+.mini{font-size:.8rem;border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);border-radius:9px;padding:.3rem .62rem;cursor:pointer;transition:all .18s;font-family:inherit}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#f0eefc}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.like-btn.on{background:#ffe9e2;border-color:#ffb59d;color:#c9512c}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.filters button{font-family:inherit;font-size:.88rem;font-weight:700;border-radius:999px;padding:.42rem 1rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;transition:all .18s}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filters button.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,75,214,.25)}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 解析区 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid #fff}
+.article-list{display:grid;gap:.9rem;margin:0}
+.article-list li{margin:0}
+.prose p{color:var(--ink-2);margin:0 0 .9rem}
+.prose h3{font-size:1.08rem;margin:1.2rem 0 .5rem}
+.prose ul{padding-left:1.15rem;color:var(--ink-2)}
+.prose li{margin:.35rem 0}
+
+/* 时间线 */
+.timeline{display:grid;gap:1rem;position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),#ffd6c9)}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;box-shadow:var(--shadow-sm)}
+.tl-item::before{content:"";position:absolute;left:-1.42rem;top:1.1rem;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem}
+.tl-item time{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;color:var(--ink);padding:.9rem 1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:#efedfb;color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .2s,background .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a div{padding:0 1rem 1rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* 订阅/投稿 */
+.cta-band{background:linear-gradient(135deg,#4a3bc0,#7b5cf0 55%,#ff8a6b);border-radius:24px;color:#fff;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow)}
+.cta-band h2{color:#fff;margin:.1rem 0 .5rem}
+.cta-band p{color:#efecff;margin:0 0 1.1rem;max-width:44rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.42)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.26)}
+
+/* 页脚 */
+footer.site{background:#1d1b33;color:#c8c5e2;margin-top:1rem;padding:2.2rem 0 1.2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.88rem}
+footer a{color:#c8c5e2}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid #322e52;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9b98bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动元素 */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1d1b33;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(28,27,43,.55);display:none;place-items:center;padding:1rem;z-index:90}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.4rem 1.5rem;box-shadow:var(--shadow);animation:pop .22s ease}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:.1rem 0 .5rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem}
+.modal .field{display:grid;gap:.35rem;margin-bottom:.8rem}
+.modal label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.modal input,.modal textarea{font:inherit;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;outline:none;color:var(--ink);background:#fbfaff}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(138,108,240,.15)}
+.modal-foot{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-close{position:absolute;right:.9rem;top:.7rem;border:0;background:transparent;font-size:1.3rem;color:var(--muted);cursor:pointer}
+.modal-inner{position:relative}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{width:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  nav.main a{padding:.6rem .8rem}
+  .searchbox{width:100%}
+  .searchbox input{width:100%}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-flex}
+  .copyright{flex-direction:column}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stat strong{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>打ppp双男主主题站 · 双男主互动档案与名场面解析</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="logo" href="#top" aria-label="打ppp双男主 首页">
+        <span class="mark" aria-hidden="true">双</span>
+        <span>打ppp双男主</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#roster">角色档案</a></li>
+          <li><a href="#scenes">名场面</a></li>
+          <li><a href="#analysis">互动解析</a></li>
+          <li><a href="#news">时讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入</a></li>
+        </ul>
+      </nav>
+      <form class="searchbox" id="searchForm" role="search">
+        <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="q" type="search" name="q" placeholder="搜索角色、名场面、关键词…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+    <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i>打ppp双男主 · 双人互动主题档案</span>
+      <h1>打ppp双男主：<em>双人互动</em>的角色档案与名场面索引</h1>
+      <p class="lead">「打ppp双男主」聚焦双男主之间的双人互动张力，从角色档案、名场面拆解到同好交流，把每一段关系的起点、转折与高光整理成可读、可查、可讨论的档案。这里不追求堆砌，只强调人物动机、场面调度与情绪递进，让新朋友快速入门，也让老朋友找到值得反复翻看的细节。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#roster">查看角色档案</a>
+        <a class="btn btn-ghost" href="#scenes">浏览名场面</a>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="打ppp双男主主题站封面：夜色中的双人剪影与城市灯光" width="1200" height="750" loading="eager">
+      <figcaption class="hero-badge"><b>128</b> 段双人互动关键节点已归档</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" aria-label="站点数据概览">
+    <div class="stat"><strong>128</strong><span>互动关键节点</span></div>
+    <div class="stat"><strong>36</strong><span>双男主角色档案</span></div>
+    <div class="stat"><strong>74</strong><span>名场面拆解文章</span></div>
+    <div class="stat"><strong>9.4万</strong><span>同好累计讨论</span></div>
+  </div>
+</div>
+
+<section id="roster">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">Roster</span>
+      <h2>角色档案：打ppp双男主的双人设定速览</h2>
+      <p>角色档案按「关系起点」分组，每一组都标注了性格互补方式、冲突触发点与高频互动场景，方便快速判断哪一对双男主更贴合你的口味。</p>
+    </div>
+
+    <div class="filters" id="filters" role="tablist" aria-label="角色档案筛选">
+      <button type="button" class="active" data-filter="all" aria-selected="true">全部</button>
+      <button type="button" data-filter="tension" aria-selected="false">强张力</button>
+      <button type="button" data-filter="grow" aria-selected="false">共同成长</button>
+      <button type="button" data-filter="classic" aria-selected="false">经典名场面</button>
+    </div>
+
+    <div class="grid g-3" id="cardGrid">
+      <article class="card" data-cat="tension classic">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：沈砚与陆时叙在雨夜天台对峙的名场面" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">强张力</span><span class="chip hot">高讨论</span></div>
+          <h3>沈砚 × 陆时叙：天台对峙与沉默和解</h3>
+          <p>一个习惯用沉默压制情绪，一个偏要把话说到底。两人的打ppp双男主互动几乎全靠对话节奏推进，第三场雨夜天台戏是全档案公认的情绪拐点。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="248">♡ 248</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="grow">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：江野与周听在校园操场并肩而行的成长线" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">共同成长</span></div>
+          <h3>江野 × 周听：把竞争关系走成并肩</h3>
+          <p>从互相较劲到彼此托底，这对双男主的进度条走得慢却扎实。操场边的长镜头被剪成多个版本，双人互动的分寸感是粉丝反复讨论的重点。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="196">♡ 196</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="classic tension">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：程照与白屿在雾中走廊交锋的经典场面" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">经典名场面</span><span class="chip">强张力</span></div>
+          <h3>程照 × 白屿：雾中走廊的三次回头</h3>
+          <p>同一段走廊被拍了三次，对应三种态度：回避、试探、确认。这段打ppp双男主的镜头语言被拆得太细，也成了新读者理解双人关系的最佳入口。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="311">♡ 311</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="grow classic">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：宋弋与谢迟在林间小屋分工协作的日常" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">共同成长</span><span class="chip">日常向</span></div>
+          <h3>宋弋 × 谢迟：林间小屋的日常协作</h3>
+          <p>没有大起大落的冲突，靠细碎的生活分工撑起双男主关系。这一段被很多读者当作「低刺激入门档」，适合第一次接触打ppp双男主主题的读者。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="142">♡ 142</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tension">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：韩九与季明在夜色街区的短兵相接" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">强张力</span></div>
+          <h3>韩九 × 季明：夜色街区的高速对话</h3>
+          <p>台词密度极高的一段双人戏，几乎每一句都在试探底线。整理时常被用来对比「沉默型双男主」与「话密型双男主」的表达差异。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="167">♡ 167</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="classic">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="打ppp双男主档案：顾洄与温行在海边灯塔下的告别与重逢" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="meta"><span class="chip">经典名场面</span></div>
+          <h3>顾洄 × 温行：灯塔下的告别与重逢</h3>
+          <p>这对双男主的情绪线被拉得很长，告别和重逢放在同一座灯塔下，构成结构上的首尾呼应。双人互动的留白处理被反复称赞。</p>
+          <div class="card-foot">
+            <button class="mini like-btn" type="button" data-count="203">♡ 203</button>
+            <button class="mini fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配的档案，换个关键词或筛选条件试试。</p>
+  </div>
+</section>
+
+<section id="scenes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">Scene Notes</span>
+      <h2>名场面拆解：双男主互动的四个高光段落</h2>
+      <p>名场面之所以成立，往往不是因为情节激烈，而是因为双人关系在那一刻发生了可见的变化。下面四段按情绪浓度从高到低排列。</p>
+    </div>
+    <div class="grid g-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=70" alt="打ppp双男主名场面拆解：雨夜对白中的视线交锋" width="900" height="560" loading="lazy">
+        <div class="card-body">
+          <h3>一、雨夜对白：把话说破之前的三十秒</h3>
+          <p>镜头先给背影，再切到双手，最后才给表情。双男主在这一段的站位始终保持一臂距离，直到最后一秒才靠近。打ppp双男主的核心不在于亲近，而在于「保持距离时的克制」被镜头如实记录。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=70" alt="打ppp双男主名场面拆解：走廊尽头的三次回头" width="900" height="560" loading="lazy">
+        <div class="card-body">
+          <h3>二、回头三次：一次比一次更诚实</h3>
+          <p>第一次回头只是确认对方还在，第二次是犹豫，第三次才真正停下脚步。三段镜头刻意用了相同的构图，让观众在重复里读出变化，这也是双男主互动的典型写法：用结构代替台词。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=70" alt="打ppp双男主名场面拆解：林间石阶上的并肩行走" width="900" height="560" loading="lazy">
+        <div class="card-body">
+          <h3>三、并肩行走：从一前一后到同频</h3>
+          <p>前半段两人始终差半步，后半段脚步逐渐重合。没有一句解释，但观众都能看懂关系的松动。这段经常被拿来当作双人互动的教学案例，节奏克制却信息量很大。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="打ppp双男主名场面拆解：雾气中的长镜头尾声" width="900" height="560" loading="lazy">
+        <div class="card-body">
+          <h3>四、长镜头尾声：留白比台词更响</h3>
+          <p>结尾没有收束，只留一个摇到远处的长镜头。双男主的对话停在半空，观众要点到为止。打ppp双男主档案里，这一段被归为「开放型收尾」，适合搭配不同解读一起阅读。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="split">
+      <div class="prose">
+        <span class="tagline">Analysis</span>
+        <h2>互动解析：双男主关系为什么能成立</h2>
+        <p>把「打ppp双男主」当作一个阅读方向来看，真正决定观感的是关系结构，而不是场面大小。我们整理档案时发现，能长期被讨论的双人组合，通常具备三个特征：动机清晰、反应可预期、变化有来由。</p>
+        <h3>动机会决定互动的方向</h3>
+        <p>一方想要靠近，另一方在回避，这种张力本身就是叙事的发动机。若两边都在等对方先动，关系就会停滞；若两边都主动，反而缺了试探的过程。绝大多数优秀段落，都是「一方进、一方退」的动态平衡。</p>
+        <h3>反应可预期，观众才愿意代入</h3>
+        <p>人物对同一件事的反应要保持一致：沉默型角色不会突然长篇大论，直白型角色也不会突然隐忍。双人互动一旦失去一致性，场面再漂亮也会显得空。</p>
+        <h3>变化要有来由</h3>
+        <p>关系松动之前，需要事件推动、外力介入或信息补齐。这一点在打ppp双男主档案里被反复强调：转折不是发生在高光时刻，而是发生在高光之前的铺垫里。</p>
+        <h3>我们的整理方法</h3>
+        <ul>
+          <li>先写关系起点，再写冲突触发点，最后写情绪拐点；</li>
+          <li>每个名场面标注镜头语言与台词密度，便于横向对比；</li>
+          <li>同好讨论区只保留可复盘的观察，不做情绪化堆叠。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="打ppp双男主互动解析配图：双线交汇的抽象光轨" width="900" height="1100" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">Timeline</span>
+      <h2>双男主时讯：档案更新与同好动态</h2>
+      <p>按时间倒序记录打ppp双男主主题站的更新节点，方便老读者快速核对新增内容。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+        <h3>「灯塔告别」段落补充三条幕后镜头解析</h3>
+        <p>新增对构图重复与光影变化的说明，并把双人站位的距离变化整理成图解，方便对照阅读。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+        <h3>角色档案新增两组「共同成长」组合</h3>
+        <p>补入两对新双男主设定，重点记录日常协作如何完成关系推进，档案总数来到三十六组。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+        <h3>互动解析专栏上线「台词密度」对比表</h3>
+        <p>用统一口径统计各段双人对话的字数与切换频率，帮助读者判断场面属于「话密型」还是「留白型」。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+        <h3>同好讨论区开放「名场面提名」通道</h3>
+        <p>读者可以提交自己心中的高光段落，站内编辑会在下一轮更新中统一整理并标注来源。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">FAQ</span>
+      <h2>常见问答：关于打ppp双男主主题站</h2>
+      <p>新手最常问的几个问题，点开查看。若仍未解决，可在加入板块留言。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">第一次接触打ppp双男主，应该从哪里开始？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>建议先看「角色档案」里的入门档组合，再读「名场面拆解」的一、二两条。先建立人物动机认知，再进入高浓度段落，阅读体验会顺畅很多。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">角色档案里的标签是什么意思？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>「强张力」指对话与情绪对抗更密集；「共同成长」指关系推进偏日常与协作；「经典名场面」指该组合拥有被反复讨论的标志性段落。标签可以组合筛选。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">站内内容多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>通常每两到三周补充一次档案与解析，时讯栏目会同步记录更新节点，包含新增段落与修订说明。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的观察吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>可以。点击页面底部的投稿入口填写主题与正文摘要，编辑会在一周内回复是否采用，并在采用时标注作者信息。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta-band">
+      <span class="tagline" style="color:#efe9ff">Join Us</span>
+      <h2>加入打ppp双男主同好计划</h2>
+      <p>无论你是想补齐阅读顺序的新朋友，还是想贡献一段名场面解析的老读者，都可以在这里找到位置。我们更看重观察是否具体、推论是否有据，而不是表达是否华丽。</p>
+      <div class="hero-actions">
+        <button class="btn btn-ghost" id="openSubmit" type="button">我要投稿</button>
+        <button class="btn btn-ghost" id="openAuthor" type="button">了解编辑团队</button>
+        <button class="btn btn-ghost" id="openReport" type="button">内容反馈</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>打ppp双男主</h3>
+        <p style="font-size:.88rem;line-height:1.8;margin:0">打ppp双男主主题站，专注双男主互动角色档案、名场面拆解与同好讨论。内容以人物动机与场面调度为核心，持续更新中。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#roster">角色档案</a></li>
+          <li><a href="#scenes">名场面拆解</a></li>
+          <li><a href="#analysis">互动解析</a></li>
+          <li><a href="#news">双男主时讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>双男主互动</li>
+          <li>双男主角色档案</li>
+          <li>名场面解析</li>
+          <li>同好社区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 打ppp双男主主题站 · 保留所有权利</span>
+      <span>免责声明：站内人物与情节为创作内容，仅用于阅读与讨论</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal modal-inner">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  var hint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function renderFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var cats = card.getAttribute('data-cat') || '';
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var matchCat = activeFilter === 'all' || cats.indexOf(activeFilter) > -1;
+      var show = matchKw && matchCat;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(kw){
+      hint.style.display = 'block';
+      hint.textContent = '已按关键词「' + qInput.value.trim() + '」筛选，命中 ' + visible + ' 条档案。';
+    } else if(activeFilter !== 'all'){
+      hint.style.display = 'block';
+      hint.textContent = '当前筛选：' + document.querySelector('#filters button.active').textContent + '，共 ' + visible + ' 条档案。';
+    } else {
+      hint.style.display = 'none';
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    renderFilter();
+    var firstVisible = cards.filter(function(c){ return c.style.display !== 'none'; })[0];
+    if(firstVisible){
+      document.getElementById('roster').scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('搜索完成，已定位到角色档案');
+    } else {
+      showToast('未找到匹配内容，请更换关键词');
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filters button'));
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      activeFilter = btn.getAttribute('data-filter');
+      renderFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      var num = on ? base + 1 : base;
+      btn.textContent = (on ? '♥ ' : '♡ ') + num;
+      if(on){ showToast('已点赞，感谢你的支持'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(html){
+    modalContent.innerHTML = html;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    modalContent.innerHTML = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">编辑团队</h3>' +
+      '<p>打ppp双男主主题站由五位长期关注双人叙事的编辑共同维护。团队分工包括档案整理、名场面拆解、镜头语言分析与同好讨论维护。</p>' +
+      '<p>我们的共识只有一条：所有结论必须能被公开内容复核，不写无法验证的推断，不制造情绪化的对立。稿件在发布前会经过至少一轮交叉校对。</p>' +
+      '<p style="font-size:.85rem;color:#6a6a85">联系邮箱：editor@dappp-shuangnanzhu.example</p>'
+    );
+  });
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">投稿入口</h3>' +
+      '<p>请填写你希望整理的段落主题与核心观察，编辑会在一周内回复。</p>' +
+      '<form id="submitForm">' +
+      '<div class="field"><label for="subTitle">主题</label><input id="subTitle" type="text" placeholder="例如：走廊回头段落的镜头重复分析" required></div>' +
+      '<div class="field"><label for="subBody">观察摘要</label><textarea id="subBody" rows="4" placeholder="简述你的论点与依据，200 字以内即可" required></textarea></div>' +
+      '<div class="modal-foot"><button class="btn btn-primary" type="submit">提交投稿</button><button class="btn btn-ghost" type="button" data-close="1">稍后再说</button></div>' +
+      '</form>'
+    );
+    var form = document.getElementById('submitForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast('投稿已提交，编辑将在七个工作日内回复');
+    });
+    form.querySelector('[data-close]').addEventListener('click', closeModal);
+  });
+
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">内容反馈</h3>' +
+      '<p>如果发现档案信息有误、图解不清或讨论区存在失当内容，请告诉我们具体位置。</p>' +
+      '<div class="field"><label for="repField">问题类型</label>' +
+      '<textarea id="repField" rows="3" placeholder="例如：某段名场面的时间线整理有误"></textarea></div>' +
+      '<div class="modal-foot"><button class="btn btn-primary" type="button" id="sendReport">发送反馈</button><button class="btn btn-ghost" type="button" data-close="1">取消</button></div>'
+    );
+    document.getElementById('sendReport').addEventListener('click', function(){
+      closeModal();
+      showToast('反馈已收到，我们会尽快核查');
+    });
+    modalContent.querySelector('[data-close]').addEventListener('click', closeModal);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
